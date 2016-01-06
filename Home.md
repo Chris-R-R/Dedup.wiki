@@ -4,7 +4,7 @@ www.logicore.se
 
 The software is provided as is. Use at your own risk.
 
-Usage: Dedup <folder> <options>
+Usage: Dedup \<folder\> \<options\>
 
 This program will find duplicate files within a folder
 
